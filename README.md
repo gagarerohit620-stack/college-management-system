@@ -1,2 +1,2 @@
 # college-management-system
-this is use to create college mangement system
+this is use to create college management system
